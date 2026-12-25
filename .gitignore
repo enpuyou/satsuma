@@ -1,0 +1,5 @@
+# Built by build.sh
+Satsuma.app/
+.DS_Store
+# Design drafts, kept on this Mac only
+design/
